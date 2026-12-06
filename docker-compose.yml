@@ -1,0 +1,8 @@
+services:
+  plataforma:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      # Para actualizar el CSV sin reconstruir la imagen
+      - ./data:/app/data
